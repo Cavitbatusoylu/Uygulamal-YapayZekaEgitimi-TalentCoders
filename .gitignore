@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Sanal ortam
+venv/
+env/
+*.venv
+
+# Gizli ortam değişkenleri
+.env
+
+# IDE ve sistem dosyaları
+.vscode/
+*.DS_Store
